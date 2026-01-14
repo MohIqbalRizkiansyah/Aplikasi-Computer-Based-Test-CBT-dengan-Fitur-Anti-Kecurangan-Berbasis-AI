@@ -18,13 +18,13 @@ app.use('/storage', express.static(path.join(__dirname, 'storage')));
 const db = require('./config/database');
 
 // Routes Placeholder
-// const authRoutes = require('./routes/authRoutes');
-// const examRoutes = require('./routes/examRoutes');
-// const proctorRoutes = require('./routes/proctorRoutes');
+const authRoutes = require('./routes/authRoutes');
+const examRoutes = require('./routes/examRoutes');
+const proctorRoutes = require('./routes/proctorRoutes');
 
-// app.use('/api/auth', authRoutes);
-// app.use('/api/exam', examRoutes);
-// app.use('/api/proctor', proctorRoutes);
+app.use('/api/auth', authRoutes);
+app.use('/api/exam', examRoutes);
+app.use('/api/proctor', proctorRoutes);
 
 app.get('/', (req, res) => {
   res.send('CBT AI Proctoring API is running...');

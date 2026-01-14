@@ -1,11 +1,9 @@
-import { useState } from 'react'
+import LoginPage from './pages/auth/LoginPage';
 
 function App() {
   return (
-    <div>
-      <h1>CBT AI Proctoring</h1>
-    </div>
-  )
+    <LoginPage />
+  );
 }
 
-export default App
+export default App;
